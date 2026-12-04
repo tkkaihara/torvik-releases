@@ -1,7 +1,7 @@
 {
- "versionCode": 87,
- "versionName": "12.7",
- "apk": "apks/Torvik-87.apk",
- "size": 1715507,
- "notes": "Tap your initial to open Settings directly. Coach's notes opens again. Proper gear icon."
+ "versionCode": 88,
+ "versionName": "12.8",
+ "apk": "apks/Torvik-88.apk",
+ "size": 1715503,
+ "notes": "Coach's notes: removed the duplicate heading."
 }
