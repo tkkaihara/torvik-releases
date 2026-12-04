@@ -1,7 +1,7 @@
 {
- "versionCode": 78,
- "versionName": "11.0",
- "apk": "apks/Torvik-78.apk",
- "size": 1657111,
- "notes": "New recording screen: full-screen map with your route in bold blue, turn-by-turn directions (spoken, even with the screen off), big stats, elevation strip, a large music player and big Pause/Finish. Shows over the lock screen while recording, like Google Maps."
+ "versionCode": 79,
+ "versionName": "11.1",
+ "apk": "apks/Torvik-79.apk",
+ "size": 1659095,
+ "notes": "Route maker: hills scale on results shows where your route sits; tap a level to re-plan, even if it gets longer."
 }
