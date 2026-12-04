@@ -1,7 +1,7 @@
 {
- "versionCode": 85,
- "versionName": "12.5",
- "apk": "apks/Torvik-85.apk",
- "size": 1715231,
- "notes": "Faster: the app opens about 45% quicker, saving is instant even with years of history (history now lives in its own storage, no size limit), and trail loading is 2-3x faster. Cleaner trail search results."
+ "versionCode": 86,
+ "versionName": "12.6",
+ "apk": "apks/Torvik-86.apk",
+ "size": 1715335,
+ "notes": "Safer storage move: keeps a second copy of your history until the new file is confirmed."
 }
