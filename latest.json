@@ -1,7 +1,7 @@
 {
- "versionCode": 83,
- "versionName": "12.3",
- "apk": "apks/Torvik-83.apk",
- "size": 1710179,
- "notes": "Trails now run from the trailhead to where people actually go: connecting trails back to the road, unnamed paths on to lakes, and summit variations marked where they leave the trail."
+ "versionCode": 84,
+ "versionName": "12.4",
+ "apk": "apks/Torvik-84.apk",
+ "size": 1712539,
+ "notes": "Bolder trail lines and park paths on every map. Route builder no longer gets stuck after Clear. Forest Service trail data: official names and numbers, trail class, allowed uses, grade, and national forest trails the map was missing."
 }
