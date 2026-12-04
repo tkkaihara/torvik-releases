@@ -1,7 +1,7 @@
 {
- "versionCode": 69,
- "versionName": "10.1",
- "apk": "apks/Torvik-69.apk",
- "size": 1625010,
- "notes": "Save route works again (and renaming). Drawing routes: taps snap to the nearest road or trail, drag points to move them, clearer toolbar."
+ "versionCode": 70,
+ "versionName": "10.2",
+ "apk": "apks/Torvik-70.apk",
+ "size": 1626346,
+ "notes": "Max estimator redesigned with a clear Estimate button. Calendar: missed days are striped so they don't look like planned Squat days. Explanations (how cycles work, how the coach decides) now open from an info button."
 }
