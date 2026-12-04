@@ -1,7 +1,7 @@
 {
- "versionCode": 79,
- "versionName": "11.1",
- "apk": "apks/Torvik-79.apk",
- "size": 1659095,
- "notes": "Route maker: hills scale on results shows where your route sits; tap a level to re-plan, even if it gets longer."
+ "versionCode": 80,
+ "versionName": "12.0",
+ "apk": "apks/Torvik-80.apk",
+ "size": 1705203,
+ "notes": "New look: Home, Plan, Start button, You, Explore. Friends: codes, cheers, challenges, buddies and nudges. CPAT program. Strava history import. Route elevation chart with steep-hill warnings. Trail search finds other names (Gothic Basin, Foggy Lake). Smoother 3D flyover."
 }
