@@ -1,7 +1,7 @@
 {
- "versionCode": 82,
- "versionName": "12.2",
- "apk": "apks/Torvik-82.apk",
- "size": 1707615,
- "notes": "Trail search covers the whole screen, and back clears what you typed."
+ "versionCode": 83,
+ "versionName": "12.3",
+ "apk": "apks/Torvik-83.apk",
+ "size": 1710179,
+ "notes": "Trails now run from the trailhead to where people actually go: connecting trails back to the road, unnamed paths on to lakes, and summit variations marked where they leave the trail."
 }
