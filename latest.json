@@ -1,7 +1,7 @@
 {
- "versionCode": 75,
- "versionName": "10.7",
- "apk": "apks/Torvik-75.apk",
- "size": 1645276,
- "notes": "Route planner: routes built on nearby loop paths (like the Green Lake loop) with laps or a short out-and-back to hit your distance, so no-crossing routes show up first. Faster: map data preloads when you open it and routes need fewer tries."
+ "versionCode": 76,
+ "versionName": "10.8",
+ "apk": "apks/Torvik-76.apk",
+ "size": 1649780,
+ "notes": "Route planner: Hills slider (flattest to hilliest), prefer trails, any or roads (uses park paths), head-toward point with an offer to lengthen the route if needed, Save route instead of Shuffle, and save routes from workout history. Climb now comes from detailed terrain data that also works offline."
 }
