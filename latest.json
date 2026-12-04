@@ -1,7 +1,7 @@
 {
- "versionCode": 64,
- "versionName": "9.6",
- "apk": "apks/Torvik-64.apk",
- "size": 1604678,
- "notes": "Trails: search trails by place or near you with distance, climb, difficulty, weather and peaks; hike a trail with wrong-turn alerts; download trails or any area for offline maps; 3D flyover; saved and completed trails."
+ "versionCode": 65,
+ "versionName": "9.7",
+ "apk": "apks/Torvik-65.apk",
+ "size": 1609618,
+ "notes": "Trail search refined: suggestions as you type with type and state, category tabs (Trails, Parks, Places, Sights), far more trails found, sidewalks and forest roads filtered out, filter sheet with difficulty, length, climb and route type, tap a trail on the map for a preview."
 }
