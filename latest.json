@@ -1,7 +1,7 @@
 {
- "versionCode": 65,
- "versionName": "9.7",
- "apk": "apks/Torvik-65.apk",
- "size": 1609618,
- "notes": "Trail search refined: suggestions as you type with type and state, category tabs (Trails, Parks, Places, Sights), far more trails found, sidewalks and forest roads filtered out, filter sheet with difficulty, length, climb and route type, tap a trail on the map for a preview."
+ "versionCode": 66,
+ "versionName": "9.8",
+ "apk": "apks/Torvik-66.apk",
+ "size": 1612686,
+ "notes": "Explore trails on a map: move anywhere and trails in view load, colored by difficulty, with difficulty and length filters. Search jumps the map. Hiking now shows the whole route's elevation chart with where you are, plus miles, time and climb left."
 }
