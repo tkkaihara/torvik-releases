@@ -1,7 +1,7 @@
 {
- "versionCode": 70,
- "versionName": "10.2",
- "apk": "apks/Torvik-70.apk",
- "size": 1626346,
- "notes": "Max estimator redesigned with a clear Estimate button. Calendar: missed days are striped so they don't look like planned Squat days. Explanations (how cycles work, how the coach decides) now open from an info button."
+ "versionCode": 71,
+ "versionName": "10.3",
+ "apk": "apks/Torvik-71.apk",
+ "size": 1636523,
+ "notes": "Add your own exercises to a workout: search or browse by muscle (Arms > Biceps, Triceps, Forearms...), suggested sets, reps and weight you can change, just this workout or every future one of that day. 23 new exercises with form guides."
 }
