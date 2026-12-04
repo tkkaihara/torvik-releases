@@ -1,7 +1,7 @@
 {
- "versionCode": 90,
- "versionName": "13.0",
- "apk": "apks/Torvik-90.apk",
- "size": 1717787,
- "notes": "Opens straight to the new home. Fixes found by a full test sweep: route planner and goal crashes. Screens that fail now offer a way home, and errors are recorded in Settings \u2192 Updates and backup \u2192 Problem report."
+ "versionCode": 91,
+ "versionName": "13.1",
+ "apk": "apks/Torvik-91.apk",
+ "size": 1727286,
+ "notes": "Update card is back on Home, plus everything else the old home had (in-progress workouts, swap notes, Move or swap, rest-day checklist, deload notice). New: gear mileage, fitness and fatigue with a readiness score, climbs with your best times, pool swims, multisport bricks."
 }
