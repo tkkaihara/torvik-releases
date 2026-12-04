@@ -1,7 +1,7 @@
 {
- "versionCode": 63,
- "versionName": "9.5",
- "apk": "apks/Torvik-63.apk",
- "size": 1585379,
- "notes": "New maps: sharper dark maps, a Terrain button with hill shading and contour lines, and hiking trails drawn clearly."
+ "versionCode": 64,
+ "versionName": "9.6",
+ "apk": "apks/Torvik-64.apk",
+ "size": 1604678,
+ "notes": "Trails: search trails by place or near you with distance, climb, difficulty, weather and peaks; hike a trail with wrong-turn alerts; download trails or any area for offline maps; 3D flyover; saved and completed trails."
 }
