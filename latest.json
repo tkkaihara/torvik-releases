@@ -1,7 +1,7 @@
 {
- "versionCode": 73,
- "versionName": "10.5",
- "apk": "apks/Torvik-73.apk",
- "size": 1641788,
- "notes": "Units split by kind: weight, height, elevation, temperature, carries, and distance chosen separately for running, walking, hiking and biking. Health Connect distances now respect your unit."
+ "versionCode": 74,
+ "versionName": "10.6",
+ "apk": "apks/Torvik-74.apk",
+ "size": 1644108,
+ "notes": "Light map that's easier to read. Satellite view is now a clean hybrid (imagery with white labels). Make a route can pick routes with the fewest road crossings. Music bar hidden in the route planner. Plan a route renamed Route planner."
 }
