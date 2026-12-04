@@ -1,7 +1,7 @@
 {
- "versionCode": 77,
- "versionName": "10.9",
- "apk": "apks/Torvik-77.apk",
- "size": 1652180,
- "notes": "Make a route is simpler: a short form, Options tucked away, then your routes with a one-line summary. Loading card while it plans. A far-away point now just sets the direction (with an optional Increase button), and the map frames your start and point. Hills are five buttons; Flattest can offer a slightly longer, flatter route."
+ "versionCode": 78,
+ "versionName": "11.0",
+ "apk": "apks/Torvik-78.apk",
+ "size": 1657111,
+ "notes": "New recording screen: full-screen map with your route in bold blue, turn-by-turn directions (spoken, even with the screen off), big stats, elevation strip, a large music player and big Pause/Finish. Shows over the lock screen while recording, like Google Maps."
 }
