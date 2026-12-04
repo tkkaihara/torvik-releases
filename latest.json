@@ -1,7 +1,7 @@
 {
- "versionCode": 71,
- "versionName": "10.3",
- "apk": "apks/Torvik-71.apk",
- "size": 1636523,
- "notes": "Add your own exercises to a workout: search or browse by muscle (Arms > Biceps, Triceps, Forearms...), suggested sets, reps and weight you can change, just this workout or every future one of that day. 23 new exercises with form guides."
+ "versionCode": 72,
+ "versionName": "10.4",
+ "apk": "apks/Torvik-72.apk",
+ "size": 1640112,
+ "notes": "Make a route, Find trails and Draw a route now open full screen: the map fills the phone and the controls sit in a pull-up sheet. Back returns to Record."
 }
