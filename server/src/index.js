@@ -28,6 +28,19 @@ function score(posts, metric, sport) {
   return P.length;
 }
 
+const LIVE_HTML = `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Live location · Torvik</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>html,body{margin:0;height:100%;font-family:system-ui,sans-serif;background:#0a0a0b;color:#f2f3f5}#m{position:absolute;inset:0}.box{position:absolute;left:12px;right:12px;bottom:16px;z-index:999;background:rgba(20,20,22,.92);border-radius:18px;padding:14px 16px}
+.k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8a8f98;font-weight:700}.v{font-size:20px;font-weight:800;margin-top:2px}.row{display:flex;gap:18px;margin-top:8px}.s{color:#8a8f98;font-size:13px;margin-top:6px}</style></head>
+<body><div id="m"></div><div class="box"><div class="k" id="who">Live location</div><div class="v" id="st">Loading…</div><div class="row"><div><div class="k">Distance</div><div class="v" id="d">–</div></div><div><div class="k">Moving time</div><div class="v" id="t">–</div></div></div><div class="s" id="u"></div></div>
+<script>const m=L.map('m',{zoomControl:false}).setView([47.6,-122.3],13);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(m);let mk=null,first=true;
+function fmt(ms){const s=Math.round(ms/1000),h=Math.floor(s/3600),mm=Math.floor(s%3600/60);return h?h+' h '+mm+' min':mm+' min';}
+async function go(){try{const r=await fetch('/live/__TOKEN__.json');const j=await r.json();if(j.error){document.getElementById('st').textContent='This link has ended.';return;}
+document.getElementById('who').textContent=(j.name?j.name+' · ':'')+'live '+(j.type||'activity');document.getElementById('st').textContent=j.state==='done'?'Finished':(j.t&&Date.now()-j.t>5*60e3?'No update for '+Math.round((Date.now()-j.t)/60000)+' min':'Moving');
+document.getElementById('d').textContent=j.dist?(j.dist/1609.344).toFixed(1)+' mi · '+(j.dist/1000).toFixed(1)+' km':'–';document.getElementById('t').textContent=j.moving?fmt(j.moving):'–';
+document.getElementById('u').textContent=j.t?'Updated '+new Date(j.t).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}):'Waiting for the first update';
+if(j.lat){const p=[j.lat,j.lon];if(!mk)mk=L.circleMarker(p,{radius:9,color:'#fff',weight:3,fillColor:'#e5383b',fillOpacity:1}).addTo(m);else mk.setLatLng(p);if(first){m.setView(p,15);first=false;}}}catch(e){}}go();setInterval(go,30000);</script></body></html>`;
+
 export default {
   async fetch(req, env) {
     if (req.method === "OPTIONS") return J({});
@@ -35,6 +48,13 @@ export default {
     const body = M === "POST" ? await req.json().catch(() => ({})) : {};
     try {
       if (path === "" || path === "/health") return J({ ok: true, app: "torvik" });
+      // live location sharing: anyone with the link can see where you are until you finish (or 24 h)
+      let lm;
+      if (path === "/live/start" && M === "POST") { const token = rid(10); await db.prepare("INSERT INTO live (token,name,created,expires) VALUES (?,?,?,?)").bind(token, clip(body.name, 40), now(), now() + 24 * 3600e3).run(); return J({ token, url: url.origin + "/live/" + token }); }
+      if ((lm = path.match(/^\/live\/(\w+)$/)) && M === "POST") { const r = await db.prepare("SELECT expires FROM live WHERE token=?").bind(lm[1]).first(); if (!r || r.expires < now()) return J({ error: "expired" }, 404);
+        await db.prepare("UPDATE live SET lat=?, lon=?, data=?, t=? WHERE token=?").bind(+body.lat || null, +body.lon || null, JSON.stringify({ dist: body.dist, moving: body.moving, type: clip(body.type, 10), state: clip(body.state, 10) }), now(), lm[1]).run(); return J({ ok: true }); }
+      if ((lm = path.match(/^\/live\/(\w+)\.json$/))) { const r = await db.prepare("SELECT * FROM live WHERE token=?").bind(lm[1]).first(); if (!r || r.expires < now()) return J({ error: "expired" }, 404); return J({ name: r.name, lat: r.lat, lon: r.lon, t: r.t, ...(JSON.parse(r.data || "{}")) }); }
+      if ((lm = path.match(/^\/live\/(\w+)$/))) return new Response(LIVE_HTML.replace("__TOKEN__", lm[1]), { headers: { "content-type": "text/html; charset=utf-8" } });
       if (path === "/register" && M === "POST") {
         const name = clip(body.name, 40).trim(); if (!name) return J({ error: "name" }, 400);
         const id = rid(12), key = rid(24); let code = mkCode();
