@@ -1,7 +1,7 @@
 {
- "versionCode": 62,
- "versionName": "9.4",
- "apk": "apks/Torvik-62.apk",
- "size": 1404900,
- "notes": "Maps and routes: real maps on recordings and activities, plan routes that follow roads and trails, follow a route with off-route alerts, import and export GPX."
+ "versionCode": 63,
+ "versionName": "9.5",
+ "apk": "apks/Torvik-63.apk",
+ "size": 1585379,
+ "notes": "New maps: sharper dark maps, a Terrain button with hill shading and contour lines, and hiking trails drawn clearly."
 }
