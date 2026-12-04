@@ -1,7 +1,7 @@
 {
- "versionCode": 76,
- "versionName": "10.8",
- "apk": "apks/Torvik-76.apk",
- "size": 1649780,
- "notes": "Route planner: Hills slider (flattest to hilliest), prefer trails, any or roads (uses park paths), head-toward point with an offer to lengthen the route if needed, Save route instead of Shuffle, and save routes from workout history. Climb now comes from detailed terrain data that also works offline."
+ "versionCode": 77,
+ "versionName": "10.9",
+ "apk": "apks/Torvik-77.apk",
+ "size": 1652180,
+ "notes": "Make a route is simpler: a short form, Options tucked away, then your routes with a one-line summary. Loading card while it plans. A far-away point now just sets the direction (with an optional Increase button), and the map frames your start and point. Hills are five buttons; Flattest can offer a slightly longer, flatter route."
 }
