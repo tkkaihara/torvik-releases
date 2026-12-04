@@ -1,7 +1,7 @@
 {
- "versionCode": 67,
- "versionName": "9.9",
- "apk": "apks/Torvik-67.apk",
- "size": 1612942,
- "notes": "Reminders (wind down, workout) now arrive on the minute instead of a few minutes late."
+ "versionCode": 68,
+ "versionName": "10.0",
+ "apk": "apks/Torvik-68.apk",
+ "size": 1623774,
+ "notes": "Record page cleaned up. Make a route: loops or out and backs of any distance (5K, 10K and more) for running, walking, biking and hiking, from your location or an address. New hike screen with route progress, elevation bars and now/next climbs. Satellite view and a my-location button on maps."
 }
