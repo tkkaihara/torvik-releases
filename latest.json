@@ -1,7 +1,7 @@
 {
- "versionCode": 68,
- "versionName": "10.0",
- "apk": "apks/Torvik-68.apk",
- "size": 1623774,
- "notes": "Record page cleaned up. Make a route: loops or out and backs of any distance (5K, 10K and more) for running, walking, biking and hiking, from your location or an address. New hike screen with route progress, elevation bars and now/next climbs. Satellite view and a my-location button on maps."
+ "versionCode": 69,
+ "versionName": "10.1",
+ "apk": "apks/Torvik-69.apk",
+ "size": 1625010,
+ "notes": "Save route works again (and renaming). Drawing routes: taps snap to the nearest road or trail, drag points to move them, clearer toolbar."
 }
