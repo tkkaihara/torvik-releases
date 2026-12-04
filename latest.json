@@ -1,7 +1,7 @@
 {
- "versionCode": 84,
- "versionName": "12.4",
- "apk": "apks/Torvik-84.apk",
- "size": 1712539,
- "notes": "Bolder trail lines and park paths on every map. Route builder no longer gets stuck after Clear. Forest Service trail data: official names and numbers, trail class, allowed uses, grade, and national forest trails the map was missing."
+ "versionCode": 85,
+ "versionName": "12.5",
+ "apk": "apks/Torvik-85.apk",
+ "size": 1715231,
+ "notes": "Faster: the app opens about 45% quicker, saving is instant even with years of history (history now lives in its own storage, no size limit), and trail loading is 2-3x faster. Cleaner trail search results."
 }
