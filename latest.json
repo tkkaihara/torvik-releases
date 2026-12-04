@@ -1,7 +1,7 @@
 {
- "versionCode": 74,
- "versionName": "10.6",
- "apk": "apks/Torvik-74.apk",
- "size": 1644108,
- "notes": "Light map that's easier to read. Satellite view is now a clean hybrid (imagery with white labels). Make a route can pick routes with the fewest road crossings. Music bar hidden in the route planner. Plan a route renamed Route planner."
+ "versionCode": 75,
+ "versionName": "10.7",
+ "apk": "apks/Torvik-75.apk",
+ "size": 1645276,
+ "notes": "Route planner: routes built on nearby loop paths (like the Green Lake loop) with laps or a short out-and-back to hit your distance, so no-crossing routes show up first. Faster: map data preloads when you open it and routes need fewer tries."
 }
