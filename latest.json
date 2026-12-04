@@ -1,7 +1,7 @@
 {
- "versionCode": 72,
- "versionName": "10.4",
- "apk": "apks/Torvik-72.apk",
- "size": 1640112,
- "notes": "Make a route, Find trails and Draw a route now open full screen: the map fills the phone and the controls sit in a pull-up sheet. Back returns to Record."
+ "versionCode": 73,
+ "versionName": "10.5",
+ "apk": "apks/Torvik-73.apk",
+ "size": 1641788,
+ "notes": "Units split by kind: weight, height, elevation, temperature, carries, and distance chosen separately for running, walking, hiking and biking. Health Connect distances now respect your unit."
 }
