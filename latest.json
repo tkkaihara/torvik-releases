@@ -1,7 +1,7 @@
 {
- "versionCode": 89,
- "versionName": "12.9",
- "apk": "apks/Torvik-89.apk",
- "size": 1715859,
- "notes": "Back now returns to the page you came from, on every screen."
+ "versionCode": 90,
+ "versionName": "13.0",
+ "apk": "apks/Torvik-90.apk",
+ "size": 1717787,
+ "notes": "Opens straight to the new home. Fixes found by a full test sweep: route planner and goal crashes. Screens that fail now offer a way home, and errors are recorded in Settings \u2192 Updates and backup \u2192 Problem report."
 }
