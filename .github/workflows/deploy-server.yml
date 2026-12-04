@@ -1,0 +1,49 @@
+name: Deploy Torvik server
+on:
+  push:
+    branches: [main]
+    paths: ["server/**", ".github/workflows/deploy-server.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install wrangler
+        run: npm i -g wrangler@3
+      - name: Find or create the database
+        run: |
+          ID=$(wrangler d1 list --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);const d=j.find(x=>x.name==="torvik");console.log(d?d.uuid:"")})')
+          if [ -z "$ID" ]; then
+            wrangler d1 create torvik
+            ID=$(wrangler d1 list --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);console.log(j.find(x=>x.name==="torvik").uuid)})')
+          fi
+          echo "D1 id: $ID"
+          sed -i "s/__D1_ID__/$ID/" wrangler.toml
+      - name: Apply schema
+        run: wrangler d1 execute torvik --remote --file=schema.sql --yes || wrangler d1 execute torvik --remote --file=schema.sql
+      - name: Deploy
+        run: |
+          wrangler deploy | tee deploy.log
+          URL=$(grep -o 'https://[a-zA-Z0-9.-]*workers\.dev' deploy.log | head -1)
+          echo "URL=$URL" >> $GITHUB_ENV
+      - name: Tell the app where the server is
+        working-directory: .
+        run: |
+          [ -n "$URL" ] || { echo "no URL found"; exit 1; }
+          printf '{"api":"%s"}\n' "$URL" > social.json
+          if ! git diff --quiet -- social.json 2>/dev/null || [ -z "$(git ls-files social.json)" ]; then
+            git config user.name "Torvik deploy"; git config user.email "noreply@github.com"
+            git add social.json && git commit -m "Server URL" && git push
+          fi
