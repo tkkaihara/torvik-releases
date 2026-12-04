@@ -1,7 +1,7 @@
 {
- "versionCode": 86,
- "versionName": "12.6",
- "apk": "apks/Torvik-86.apk",
- "size": 1715335,
- "notes": "Safer storage move: keeps a second copy of your history until the new file is confirmed."
+ "versionCode": 87,
+ "versionName": "12.7",
+ "apk": "apks/Torvik-87.apk",
+ "size": 1715507,
+ "notes": "Tap your initial to open Settings directly. Coach's notes opens again. Proper gear icon."
 }
