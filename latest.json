@@ -1,7 +1,7 @@
 {
- "versionCode": 97,
- "versionName": "13.7",
- "apk": "apks/Torvik-97.apk",
- "size": 1778441,
- "notes": "Running plans rebuilt on current research: plan by distance (or time), long runs grow at most 10% a week and are held to 10% over your longest run this month, marathon long runs peak at 26-32 km within about 3 hours, 4 runs a week for marathons, a strict 3-week taper that cuts every run, no long run in race week, building marathon-pace long runs, and a warning when your base is too small for your race date."
+ "versionCode": 98,
+ "versionName": "13.8",
+ "apk": "apks/Torvik-98.apk",
+ "size": 1778737,
+ "notes": "Dumbbell and kettlebell weights are labeled per hand (curls, presses, flyes, raises, rows, lunges, split squats, step-ups, shrugs, carries)."
 }
