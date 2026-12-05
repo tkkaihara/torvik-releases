@@ -1,7 +1,7 @@
 {
- "versionCode": 93,
- "versionName": "13.3",
- "apk": "apks/Torvik-93.apk",
- "size": 1754688,
- "notes": "Routes that fit today's workout, a new-streets mode, routing by bike type, surface breakdown, water and restroom stops along routes, dog rules on trails, and finish-together group runs. Pace targets in guided runs now read correctly."
+ "versionCode": 94,
+ "versionName": "13.4",
+ "apk": "apks/Torvik-94.apk",
+ "size": 1771675,
+ "notes": "Test-prep library (Army AFT, Air Force PFA, Navy PRT, Marine PFT, police academy, wildland pack and field tests). Trip prep with packing list, altitude advice and destination forecast. Reshape today for short time, low energy or no gym. Best time to get outside, smoke alerts, and moving wet or smoky long sessions. EV range and fast chargers for hike suggestions."
 }
