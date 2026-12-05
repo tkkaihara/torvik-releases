@@ -1,7 +1,7 @@
 {
- "versionCode": 92,
- "versionName": "13.2",
- "apk": "apks/Torvik-92.apk",
- "size": 1745719,
- "notes": "Guided runs: today's intervals, threshold and run/walk sessions become spoken steps with pace targets. Bluetooth heart-rate straps, cadence and power meters, with heart-rate zones on each activity. Rerouting when you leave a route. Crash detection that texts your emergency contacts. Live location link anyone can open in a browser."
+ "versionCode": 93,
+ "versionName": "13.3",
+ "apk": "apks/Torvik-93.apk",
+ "size": 1754688,
+ "notes": "Routes that fit today's workout, a new-streets mode, routing by bike type, surface breakdown, water and restroom stops along routes, dog rules on trails, and finish-together group runs. Pace targets in guided runs now read correctly."
 }
