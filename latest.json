@@ -1,7 +1,7 @@
 {
- "versionCode": 95,
- "versionName": "13.5",
- "apk": "apks/Torvik-95.apk",
- "size": 1772471,
- "notes": "The bottom panel on Make a route, the route builder and Trails now gets out of the way: move the map or swipe the handle down and it shrinks to a slim bar; tap it or swipe up to bring it back."
+ "versionCode": 96,
+ "versionName": "13.6",
+ "apk": "apks/Torvik-96.apk",
+ "size": 1772707,
+ "notes": "Map panels resize freely: drag the handle to any height and it stays there. Moving the map no longer hides the panel. Tap the handle to tuck it away or bring it back."
 }
