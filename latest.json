@@ -1,7 +1,7 @@
 {
- "versionCode": 98,
- "versionName": "13.8",
- "apk": "apks/Torvik-98.apk",
- "size": 1778737,
- "notes": "Dumbbell and kettlebell weights are labeled per hand (curls, presses, flyes, raises, rows, lunges, split squats, step-ups, shrugs, carries)."
+ "versionCode": 99,
+ "versionName": "13.9",
+ "apk": "apks/Torvik-99.apk",
+ "size": 1778741,
+ "notes": "Carries now use the same per-hand label as dumbbell moves (lb/hand in the set table, 'per hand' on the target)."
 }
