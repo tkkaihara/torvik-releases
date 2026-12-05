@@ -1,7 +1,7 @@
 {
- "versionCode": 94,
- "versionName": "13.4",
- "apk": "apks/Torvik-94.apk",
- "size": 1771675,
- "notes": "Test-prep library (Army AFT, Air Force PFA, Navy PRT, Marine PFT, police academy, wildland pack and field tests). Trip prep with packing list, altitude advice and destination forecast. Reshape today for short time, low energy or no gym. Best time to get outside, smoke alerts, and moving wet or smoky long sessions. EV range and fast chargers for hike suggestions."
+ "versionCode": 95,
+ "versionName": "13.5",
+ "apk": "apks/Torvik-95.apk",
+ "size": 1772471,
+ "notes": "The bottom panel on Make a route, the route builder and Trails now gets out of the way: move the map or swipe the handle down and it shrinks to a slim bar; tap it or swipe up to bring it back."
 }
