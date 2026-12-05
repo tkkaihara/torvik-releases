@@ -1,7 +1,7 @@
 {
- "versionCode": 91,
- "versionName": "13.1",
- "apk": "apks/Torvik-91.apk",
- "size": 1727286,
- "notes": "Update card is back on Home, plus everything else the old home had (in-progress workouts, swap notes, Move or swap, rest-day checklist, deload notice). New: gear mileage, fitness and fatigue with a readiness score, climbs with your best times, pool swims, multisport bricks."
+ "versionCode": 92,
+ "versionName": "13.2",
+ "apk": "apks/Torvik-92.apk",
+ "size": 1745719,
+ "notes": "Guided runs: today's intervals, threshold and run/walk sessions become spoken steps with pace targets. Bluetooth heart-rate straps, cadence and power meters, with heart-rate zones on each activity. Rerouting when you leave a route. Crash detection that texts your emergency contacts. Live location link anyone can open in a browser."
 }
