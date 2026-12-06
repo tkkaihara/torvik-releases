@@ -1,7 +1,7 @@
 {
- "versionCode": 109,
- "versionName": "14.9",
- "apk": "apks/Torvik-109.apk",
- "size": 2856109,
- "notes": "Your week on Home: weekly step and workout rings, 2 spare days a week, and a streak that counts weeks, so one busy day never breaks it. Short a day on steps? The shortfall is added to tomorrow (capped), and making it up earns a catch-up. Coming back after a missed workout gets a Comeback screen. New week recap: workouts, steps, calories, your work in watts (enough to run a toaster for...), and records you set. While anything is recording, a bar on every screen takes you back to it, and auto-recorded walks show on Home until you open them. Auto-pause no longer vibrates unless you turn it on (Settings > Outdoors > Recording). Fixed: the caffeine card now shows on Home."
+ "versionCode": 110,
+ "versionName": "15.0",
+ "apk": "apks/Torvik-110.apk",
+ "size": 2857445,
+ "notes": "Group runs: see teammates as dots on your live map. The host can tap Start together for a 10-second countdown on everyone's phone, then recording starts for all of you at once. Finish-together pacing now only asks the faster runners to ease off; nobody gets told to speed up."
 }
