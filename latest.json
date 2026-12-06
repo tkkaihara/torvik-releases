@@ -1,7 +1,7 @@
 {
- "versionCode": 106,
- "versionName": "14.6",
- "apk": "apks/Torvik-106.apk",
- "size": 1813237,
- "notes": "Caffeine timing on Today (before training, and a daily cutoff 8 h before lights out). Workouts can be sent to Health Connect (Settings > Connections). Walks and runs are auto-logged from your step count. CPAT plan: reaches 30 min with a 50 lb vest, stair intervals build to 75 lb, and lifting is light the last two weeks. Safer weekly progression for hikes, rides and swims; lighter interval days in recovery weeks; each lift gets its own max test on 2-day lifting plans. Clearer wording: Change workout time, Recovery day, CPAT results warning. Firefighter-only workouts and exercises only show on CPAT plans. Bench day no longer includes vest stairs."
+ "versionCode": 107,
+ "versionName": "14.7",
+ "apk": "apks/Torvik-107.apk",
+ "size": 2838541,
+ "notes": "Optional auto-record with GPS: turn it on in Settings > Connections and walks and runs record on their own in the background, with the route (needs location set to Allow all the time). Step-based auto-logging now looks back 14 days. New Driving unit in Settings > Outdoors > Units (EV range and chargers use it). Weather now follows your temperature setting."
 }
