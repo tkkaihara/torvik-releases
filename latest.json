@@ -1,7 +1,7 @@
 {
- "versionCode": 107,
- "versionName": "14.7",
- "apk": "apks/Torvik-107.apk",
- "size": 2838541,
- "notes": "Optional auto-record with GPS: turn it on in Settings > Connections and walks and runs record on their own in the background, with the route (needs location set to Allow all the time). Step-based auto-logging now looks back 14 days. New Driving unit in Settings > Outdoors > Units (EV range and chargers use it). Weather now follows your temperature setting."
+ "versionCode": 108,
+ "versionName": "14.8",
+ "apk": "apks/Torvik-108.apk",
+ "size": 2843865,
+ "notes": "Daily steps on Home with an editable goal that adjusts to your plan: more on recovery days, a bit less in taper weeks, and a gradual build if you've been under it lately. Tap the steps tile for your week and to change the goal. The readiness score is now off unless you turn it on (Settings > Workout options). Swim plans get a Long Swim day and use all your training days. Mark a dog walk on any walk, run or hike page; auto-recorded walks can count for your dog automatically. Heart rate from a sensor is now sent to Health Connect."
 }
