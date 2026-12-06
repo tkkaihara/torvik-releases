@@ -1,7 +1,7 @@
 {
- "versionCode": 99,
- "versionName": "13.9",
- "apk": "apks/Torvik-99.apk",
- "size": 1778741,
- "notes": "Carries now use the same per-hand label as dumbbell moves (lb/hand in the set table, 'per hand' on the target)."
+ "versionCode": 100,
+ "versionName": "14.0",
+ "apk": "apks/Torvik-100.apk",
+ "size": 1779149,
+ "notes": "Reshape today: enter any number of minutes (10 to 180), and the session now fills your time more closely by trimming sets before dropping exercises."
 }
