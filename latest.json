@@ -1,7 +1,7 @@
 {
- "versionCode": 101,
- "versionName": "14.1",
- "apk": "apks/Torvik-101.apk",
- "size": 1779149,
- "notes": "Weather card on Home now shows on days with outdoor cardio (it wasn't appearing). Fixed dates being a day off after 4 pm Pacific in the weather 'move it' tip and the CPAT test date."
+ "versionCode": 102,
+ "versionName": "14.2",
+ "apk": "apks/Torvik-102.apk",
+ "size": 1784853,
+ "notes": "Faster and lighter on data: routes, searches, elevation and weather are cached on your phone; drive times to trailheads are saved per trail; US weather now comes from the National Weather Service; place search runs on your phone; background message checks pause overnight and when you have no friends or challenges."
 }
