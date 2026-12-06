@@ -64,9 +64,15 @@ export default {
         const n = await db.prepare("SELECT COUNT(*) AS n FROM grp_member WHERE code=?").bind(gm[1]).first(); if (n.n >= 20) return J({ error: "This group is full." }, 400);
         const token = await newLive(body.name); await db.prepare("INSERT INTO grp_member (code,token,name,joined) VALUES (?,?,?,?)").bind(gm[1], token, clip(body.name, 40), now()).run();
         return J({ code: gm[1], token, target: g.target, title: g.name }); }
+      // start together: the host sets a start time a few seconds ahead; every phone counts down to it
+      if ((gm = path.match(/^\/group\/([A-Z0-9]{6})\/go$/)) && M === "POST") { const g = await db.prepare("SELECT * FROM grp WHERE code=?").bind(gm[1]).first(); if (!g || g.expires < now()) return J({ error: "That code isn't active." }, 404);
+        const host = await db.prepare("SELECT token FROM grp_member WHERE code=? ORDER BY joined LIMIT 1").bind(gm[1]).first(); if (!host || host.token !== String(body.token || "")) return J({ error: "Only the person who started the group can start it." }, 403);
+        const at = now() + Math.min(30, Math.max(5, Math.round(+body.secs || 10))) * 1000; await db.prepare("INSERT INTO grp_go (code,go) VALUES (?,?) ON CONFLICT(code) DO UPDATE SET go=excluded.go").bind(gm[1], at).run();
+        return J({ ok: true, go: at, now: now() }); }
       if ((gm = path.match(/^\/group\/([A-Z0-9]{6})\.json$/))) { const g = await db.prepare("SELECT * FROM grp WHERE code=?").bind(gm[1]).first(); if (!g) return J({ error: "not found" }, 404);
+        const go = await db.prepare("SELECT go FROM grp_go WHERE code=?").bind(gm[1]).first().catch(() => null);
         const rs = await db.prepare("SELECT m.token, m.name, l.lat, l.lon, l.data, l.t FROM grp_member m LEFT JOIN live l ON l.token=m.token WHERE m.code=? ORDER BY m.joined").bind(gm[1]).all();
-        return J({ code: g.code, target: g.target, title: g.name, members: (rs.results || []).map(r => ({ id: r.token.slice(0, 4), name: r.name, lat: r.lat, lon: r.lon, t: r.t, ...(JSON.parse(r.data || "{}")) })) }); }
+        return J({ code: g.code, target: g.target, title: g.name, go: go ? go.go : null, now: now(), host: rs.results && rs.results[0] ? rs.results[0].token.slice(0, 4) : null, members: (rs.results || []).map(r => ({ id: r.token.slice(0, 4), name: r.name, lat: r.lat, lon: r.lon, t: r.t, ...(JSON.parse(r.data || "{}")) })) }); }
       if ((lm = path.match(/^\/live\/(\w+)\.json$/))) { const r = await db.prepare("SELECT * FROM live WHERE token=?").bind(lm[1]).first(); if (!r || r.expires < now()) return J({ error: "expired" }, 404); return J({ name: r.name, lat: r.lat, lon: r.lon, t: r.t, ...(JSON.parse(r.data || "{}")) }); }
       if ((lm = path.match(/^\/live\/(\w+)$/))) return new Response(LIVE_HTML.replace("__TOKEN__", lm[1]), { headers: { "content-type": "text/html; charset=utf-8" } });
       if (path === "/register" && M === "POST") {
