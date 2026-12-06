@@ -1,7 +1,7 @@
 {
- "versionCode": 103,
- "versionName": "14.3",
- "apk": "apks/Torvik-103.apk",
- "size": 1790432,
- "notes": "Readiness now uses resting heart rate, HRV and sleep from your watch (Health Connect), your own max heart rate, and your lifting effort ratings; watch workouts count toward fitness and show heart-rate zones; log sleep by hand too. New: Taken? on any exercise swaps it for today. Fixed: dragging a map panel no longer stops if the screen refreshes mid-drag."
+ "versionCode": 104,
+ "versionName": "14.4",
+ "apk": "apks/Torvik-104.apk",
+ "size": 1797659,
+ "notes": "Say a set: tap the mic in a workout and say '225 for 5', '8 reps at 50', 'same again' or add 'RPE 8'. Race-day plan: splits for your goal time paced for the course's hills, a fueling schedule with where to take each gel, and a guided race run that speaks each split and gel."
 }
