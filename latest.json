@@ -1,7 +1,7 @@
 {
- "versionCode": 110,
- "versionName": "15.0",
- "apk": "apks/Torvik-110.apk",
- "size": 2857445,
- "notes": "Group runs: see teammates as dots on your live map. The host can tap Start together for a 10-second countdown on everyone's phone, then recording starts for all of you at once. Finish-together pacing now only asks the faster runners to ease off; nobody gets told to speed up."
+ "versionCode": 111,
+ "versionName": "15.1",
+ "apk": "apks/Torvik-111.apk",
+ "size": 2857845,
+ "notes": "Trail finder: every trail now has a dot at its trailhead with its length (in your hiking unit), colored by difficulty. Tap a dot to see the trail."
 }
