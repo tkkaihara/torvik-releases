@@ -1,7 +1,7 @@
 {
- "versionCode": 115,
- "versionName": "16.1",
- "apk": "apks/Torvik-115.apk",
- "size": 2888113,
- "notes": "Week recap records are now stickers. Run, ride and hike summaries show stickers for your longest, most climb and fastest efforts."
+ "versionCode": 116,
+ "versionName": "16.2",
+ "apk": "apks/Torvik-116.apk",
+ "size": 2888621,
+ "notes": "Clearer update messages (canceling the install just says so), and on-screen messages stack neatly instead of covering each other."
 }
