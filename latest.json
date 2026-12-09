@@ -1,7 +1,7 @@
 {
- "versionCode": 119,
- "versionName": "16.5",
- "apk": "apks/Torvik-119.apk",
- "size": 2896950,
- "notes": "Rest days close the workout ring with a moon. Distance only shows when you have runs planned, and says it's how far you ran. Friends moved to a Feed (button at the top of Today). Lift goals show all your lifts; tap for a graph with your goal line. Records are stickers. Training load explained in plain words (freshness, not 'form'). Food: suggestions as you type, eggs by count, your own supplement doses. Hide the music bar. Explore: trail dots show right away and group when zoomed out, clearer Map/Terrain/Satellite switch, more town names. The last tab is now Settings."
+ "versionCode": 120,
+ "versionName": "16.6",
+ "apk": "apks/Torvik-120.apk",
+ "size": 2899087,
+ "notes": "Update notice always sits at the very top of Today. Every icon inside a ring is measured and centred with equal padding. Bigger tap targets, readable red buttons, glass tab bar and music bar, springy presses. Streak hidden until you have one."
 }
