@@ -1,7 +1,7 @@
 {
- "versionCode": 111,
- "versionName": "15.1",
- "apk": "apks/Torvik-111.apk",
- "size": 2857845,
- "notes": "Trail finder: every trail now has a dot at its trailhead with its length (in your hiking unit), colored by difficulty. Tap a dot to see the trail."
+ "versionCode": 112,
+ "versionName": "15.2",
+ "apk": "apks/Torvik-112.apk",
+ "size": 2864965,
+ "notes": "Timed sets count down in their own button, with a 5 s switch between sides. The music bar is never covered. Auto-log waits for 10 steady minutes (change it in Settings). Workout progress bar with time left; finished exercises fold up. Plates shown inside to outside, set up so you only pull plates off as the weight drops. Goal taps in the quiz highlight right away."
 }
