@@ -1,7 +1,7 @@
 {
- "versionCode": 116,
- "versionName": "16.2",
- "apk": "apks/Torvik-116.apk",
- "size": 2888621,
- "notes": "Clearer update messages (canceling the install just says so), and on-screen messages stack neatly instead of covering each other."
+ "versionCode": 117,
+ "versionName": "16.3",
+ "apk": "apks/Torvik-117.apk",
+ "size": 2888609,
+ "notes": "On/off switches in Auto-log, dog walks and race settings show properly instead of a gray box."
 }
