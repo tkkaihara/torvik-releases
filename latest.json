@@ -1,7 +1,7 @@
 {
- "versionCode": 113,
- "versionName": "15.3",
- "apk": "apks/Torvik-113.apk",
- "size": 2873677,
- "notes": "Trails show when zoomed out, with a length range slider. Stair climber and treadmill steps count toward your day. Volume fits your experience level. Set your own rest; it shortens when you're short on time. Add or drop sets, end an exercise early (and skip the rest of leg day), rate a workout too easy or too hard to move the next weights. Dumbbells-only option for travel. Straight sets or pairs. Main lifts fill every rest with light work. 5-minute cool-down on lifting days."
+ "versionCode": 114,
+ "versionName": "16.0",
+ "apk": "apks/Torvik-114.apk",
+ "size": 2887345,
+ "notes": "New look: wave background and a new tab bar (Today, Progress, Food, Explore, You). Today shows your day from wake to sleep with workout, coffee cutoff and wind-down, rings for workout, steps and protein, and a short to-do list. Tap + to log a run, ride or hike. New Food tab: protein target, foods by weight, quick adds, supplements on your to-do list. Settings as simple rows. A recap with record stickers after every workout. BMI on Progress."
 }
