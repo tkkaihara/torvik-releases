@@ -1,7 +1,7 @@
 {
- "versionCode": 114,
- "versionName": "16.0",
- "apk": "apks/Torvik-114.apk",
- "size": 2887345,
- "notes": "New look: wave background and a new tab bar (Today, Progress, Food, Explore, You). Today shows your day from wake to sleep with workout, coffee cutoff and wind-down, rings for workout, steps and protein, and a short to-do list. Tap + to log a run, ride or hike. New Food tab: protein target, foods by weight, quick adds, supplements on your to-do list. Settings as simple rows. A recap with record stickers after every workout. BMI on Progress."
+ "versionCode": 115,
+ "versionName": "16.1",
+ "apk": "apks/Torvik-115.apk",
+ "size": 2888113,
+ "notes": "Week recap records are now stickers. Run, ride and hike summaries show stickers for your longest, most climb and fastest efforts."
 }
