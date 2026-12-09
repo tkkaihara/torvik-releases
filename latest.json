@@ -1,7 +1,7 @@
 {
- "versionCode": 118,
- "versionName": "16.4",
- "apk": "apks/Torvik-118.apk",
- "size": 2889121,
- "notes": "Settings tidy-up: on/off switches everywhere, long notes fold to two lines (tap to read more), compact import and export cards, calendar and target icons, centered max totals."
+ "versionCode": 119,
+ "versionName": "16.5",
+ "apk": "apks/Torvik-119.apk",
+ "size": 2896950,
+ "notes": "Rest days close the workout ring with a moon. Distance only shows when you have runs planned, and says it's how far you ran. Friends moved to a Feed (button at the top of Today). Lift goals show all your lifts; tap for a graph with your goal line. Records are stickers. Training load explained in plain words (freshness, not 'form'). Food: suggestions as you type, eggs by count, your own supplement doses. Hide the music bar. Explore: trail dots show right away and group when zoomed out, clearer Map/Terrain/Satellite switch, more town names. The last tab is now Settings."
 }
