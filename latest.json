@@ -1,7 +1,7 @@
 {
- "versionCode": 112,
- "versionName": "15.2",
- "apk": "apks/Torvik-112.apk",
- "size": 2864965,
- "notes": "Timed sets count down in their own button, with a 5 s switch between sides. The music bar is never covered. Auto-log waits for 10 steady minutes (change it in Settings). Workout progress bar with time left; finished exercises fold up. Plates shown inside to outside, set up so you only pull plates off as the weight drops. Goal taps in the quiz highlight right away."
+ "versionCode": 113,
+ "versionName": "15.3",
+ "apk": "apks/Torvik-113.apk",
+ "size": 2873677,
+ "notes": "Trails show when zoomed out, with a length range slider. Stair climber and treadmill steps count toward your day. Volume fits your experience level. Set your own rest; it shortens when you're short on time. Add or drop sets, end an exercise early (and skip the rest of leg day), rate a workout too easy or too hard to move the next weights. Dumbbells-only option for travel. Straight sets or pairs. Main lifts fill every rest with light work. 5-minute cool-down on lifting days."
 }
