@@ -1,7 +1,7 @@
 {
- "versionCode": 117,
- "versionName": "16.3",
- "apk": "apks/Torvik-117.apk",
- "size": 2888609,
- "notes": "On/off switches in Auto-log, dog walks and race settings show properly instead of a gray box."
+ "versionCode": 118,
+ "versionName": "16.4",
+ "apk": "apks/Torvik-118.apk",
+ "size": 2889121,
+ "notes": "Settings tidy-up: on/off switches everywhere, long notes fold to two lines (tap to read more), compact import and export cards, calendar and target icons, centered max totals."
 }
