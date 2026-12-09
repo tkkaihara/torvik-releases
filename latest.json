@@ -1,7 +1,7 @@
 {
- "versionCode": 120,
- "versionName": "16.6",
- "apk": "apks/Torvik-120.apk",
- "size": 2899087,
- "notes": "Update notice always sits at the very top of Today. Every icon inside a ring is measured and centred with equal padding. Bigger tap targets, readable red buttons, glass tab bar and music bar, springy presses. Streak hidden until you have one."
+ "versionCode": 121,
+ "versionName": "16.7",
+ "apk": "apks/Torvik-121.apk",
+ "size": 2919519,
+ "notes": "New layout. Progress: Overview, History, Records, with goals for any exercise and one chart for all your lifts (drag to read any date). Today: one This week card; long-press to rearrange. Plan opens from Today with Week, Month, Program, Library. + only starts things, and you can log a past workout. Routes live in Explore, which now filters loops and out-and-back trails. Settings regrouped, with a Show both units option. If a lift is going badly, the app offers to lighten or stop it and eases the next sessions. New users get a 4-week starter checklist."
 }
