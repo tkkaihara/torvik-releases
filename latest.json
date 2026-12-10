@@ -1,7 +1,7 @@
 {
- "versionCode": 126,
- "versionName": "17.2",
- "apk": "apks/Torvik-126.apk",
- "size": 2939123,
- "notes": "New max celebration. Max updates are announced once, not every launch. Suggested routes no longer pile up in Your routes. Edit Today: the page scrolls, drag sections by their handle, remove and add sections and tiles. List sections fold. About 100 more foods, including nuts and nut butters by the tablespoon."
+ "versionCode": 127,
+ "versionName": "17.3",
+ "apk": "apks/Torvik-127.apk",
+ "size": 2942595,
+ "notes": "Body: one card for weight, body fat and BMI on a shared timeline; drag to read all three on any day. Body fat imports from your smart scale through Health Connect, or type it in."
 }
