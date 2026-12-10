@@ -1,7 +1,7 @@
 {
- "versionCode": 132,
- "versionName": "17.8",
- "apk": "apks/Torvik-132.apk",
- "size": 4780295,
- "notes": "Workout fixes (right day and time, variations count toward your max, two-column pairing), trails (no duplicates, whole trails, state and Forest Service data, destination picker, turnaround alert), battery saver, one-button offline download with Map/Satellite + Topo, scan check and label photos, supplements, recipes import/stars/baking/sharing, coffee drinks"
+ "versionCode": 133,
+ "versionName": "17.9",
+ "apk": "apks/Torvik-133.apk",
+ "size": 4784591,
+ "notes": "Typing in trail search no longer lags. Elevation charts show heights on the side. Strength over time now matches your max. Auto-logged walks keep their start (Settings, Auto-log, Record from the start)."
 }
