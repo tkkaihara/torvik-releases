@@ -1,7 +1,7 @@
 {
- "versionCode": 124,
- "versionName": "17.0",
- "apk": "apks/Torvik-124.apk",
- "size": 2929139,
- "notes": "Your routes show on the Explore map in purple with their names; tap one to open it. Trails load faster: map tiles are saved on your phone for 30 days and download 8 at a time."
+ "versionCode": 125,
+ "versionName": "17.1",
+ "apk": "apks/Torvik-125.apk",
+ "size": 2932159,
+ "notes": "Loop filter fixed: saved trail dots follow it, lollipop trails count as loops, and small gaps no longer break loops. Save any area in Explore for instant trails and offline maps. Swipe the music bar away; it tucks into a tab on the screen edge you can drag anywhere."
 }
