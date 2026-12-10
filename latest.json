@@ -1,7 +1,7 @@
 {
- "versionCode": 128,
- "versionName": "17.4",
- "apk": "apks/Torvik-128.apk",
- "size": 3281616,
- "notes": "New Food screen: calories and protein, carbs and fat against your targets; search or scan a barcode; one-tap recent foods; your day grouped by morning, midday and evening. Nutrients page with vitamins and minerals as a percent of daily value. Targets you can set by goal or by hand."
+ "versionCode": 129,
+ "versionName": "17.5",
+ "apk": "apks/Torvik-129.apk",
+ "size": 3292437,
+ "notes": "Find: one button on Today (and a search box in Settings) finds any page, setting, route or workout, and shows everything you've saved in one place. Custom workouts: build from scratch, schedule one day or every week, share to the Feed, save friends'. Sleep page with bed and wake times and sleep stages from your tracker. Tiles on Today open their detail."
 }
