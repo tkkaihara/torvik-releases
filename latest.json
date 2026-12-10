@@ -1,7 +1,7 @@
 {
- "versionCode": 130,
- "versionName": "17.6",
- "apk": "apks/Torvik-130.apk",
- "size": 3296317,
- "notes": "Food targets follow your goal and today's training; a shorter workout keeps its main lift; cleaner, solid buttons and tidier screens"
+ "versionCode": 131,
+ "versionName": "17.7",
+ "apk": "apks/Torvik-131.apk",
+ "size": 3701233,
+ "notes": "7,400-food USDA library with portions; typo-proof search; recipes with nutrition labels; plan and copy meals across days; loop filter now applies to the map"
 }
