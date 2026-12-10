@@ -1,7 +1,7 @@
 {
- "versionCode": 122,
- "versionName": "16.8",
- "apk": "apks/Torvik-122.apk",
- "size": 2919691,
- "notes": "Weigh-ins from your smart scale now show up as soon as you switch back to Torvik. Works with any scale app that saves to Health Connect."
+ "versionCode": 123,
+ "versionName": "16.9",
+ "apk": "apks/Torvik-123.apk",
+ "size": 2927515,
+ "notes": "Auto-logged walks need 10 minutes of continuous walking, and nothing shows (no bar, no notification) until then. Text centred in every button. Long-press rearranging works with a finger. Pull down anywhere to refresh. Swipe the activity bar away; it no longer covers the page or the music button. A long walk ticks the rest-day walk. Your max rises when your sets beat it. Weight and BMI graph. Paces while logging a run. Trail dots fill in as you pan zoomed out. Caffeine cutoff now depends on the dose."
 }
