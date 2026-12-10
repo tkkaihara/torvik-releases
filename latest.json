@@ -1,7 +1,7 @@
 {
- "versionCode": 129,
- "versionName": "17.5",
- "apk": "apks/Torvik-129.apk",
- "size": 3292437,
- "notes": "Find: one button on Today (and a search box in Settings) finds any page, setting, route or workout, and shows everything you've saved in one place. Custom workouts: build from scratch, schedule one day or every week, share to the Feed, save friends'. Sleep page with bed and wake times and sleep stages from your tracker. Tiles on Today open their detail."
+ "versionCode": 130,
+ "versionName": "17.6",
+ "apk": "apks/Torvik-130.apk",
+ "size": 3296317,
+ "notes": "Food targets follow your goal and today's training; a shorter workout keeps its main lift; cleaner, solid buttons and tidier screens"
 }
