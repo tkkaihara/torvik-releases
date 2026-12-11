@@ -1,7 +1,7 @@
 {
- "versionCode": 135,
- "versionName": "17.11",
- "apk": "apks/Torvik-135.apk",
- "size": 4788113,
- "notes": "Explore map pans and loads much more smoothly. Exercise how-to animations are hidden for now while they get fixed; the written steps and video links are still there."
+ "versionCode": 136,
+ "versionName": "17.12",
+ "apk": "apks/Torvik-136.apk",
+ "size": 4788245,
+ "notes": "New Scarlet colors: a brighter red accent, with gold marking streaks and records."
 }
