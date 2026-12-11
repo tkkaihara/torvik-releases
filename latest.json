@@ -1,7 +1,7 @@
 {
- "versionCode": 137,
- "versionName": "17.13",
- "apk": "apks/Torvik-137.apk",
- "size": 4792061,
- "notes": "Faster all around: the Explore map comes back instantly and pans smoother, food search keeps up with your typing, and screens switch quicker. The bars no longer blur what's behind them."
+ "versionCode": 138,
+ "versionName": "17.14",
+ "apk": "apks/Torvik-138.apk",
+ "size": 4794289,
+ "notes": "Rest days now aim for your own step goal. Trails load much faster and no longer freeze the map: the map's own tiles load first, and only the area you can see is searched."
 }
