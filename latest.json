@@ -1,7 +1,7 @@
 {
- "versionCode": 140,
- "versionName": "17.16",
- "apk": "apks/Torvik-140.apk",
- "size": 4796721,
- "notes": "Explore is lighter: zoomed far out it no longer downloads trails, loading shows as a small spinner, and trails it has found are remembered so reopening the app shows them right away."
+ "versionCode": 141,
+ "versionName": "17.17",
+ "apk": "apks/Torvik-141.apk",
+ "size": 4683219,
+ "notes": "Food tab redesign and improved one-tap copy behavior."
 }
