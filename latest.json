@@ -1,7 +1,7 @@
 {
- "versionCode": 139,
- "versionName": "17.15",
- "apk": "apks/Torvik-139.apk",
- "size": 4795017,
- "notes": "Explore opens straight away: the map and nearby trails are prepared in the background a few seconds after the app starts."
+ "versionCode": 140,
+ "versionName": "17.16",
+ "apk": "apks/Torvik-140.apk",
+ "size": 4796721,
+ "notes": "Explore is lighter: zoomed far out it no longer downloads trails, loading shows as a small spinner, and trails it has found are remembered so reopening the app shows them right away."
 }
