@@ -1,7 +1,7 @@
 {
- "versionCode": 133,
- "versionName": "17.9",
- "apk": "apks/Torvik-133.apk",
- "size": 4784591,
- "notes": "Typing in trail search no longer lags. Elevation charts show heights on the side. Strength over time now matches your max. Auto-logged walks keep their start (Settings, Auto-log, Record from the start)."
+ "versionCode": 134,
+ "versionName": "17.10",
+ "apk": "apks/Torvik-134.apk",
+ "size": 4784599,
+ "notes": "Wording: Up-to-date."
 }
