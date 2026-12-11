@@ -1,7 +1,7 @@
 {
- "versionCode": 136,
- "versionName": "17.12",
- "apk": "apks/Torvik-136.apk",
- "size": 4788245,
- "notes": "New Scarlet colors: a brighter red accent, with gold marking streaks and records."
+ "versionCode": 137,
+ "versionName": "17.13",
+ "apk": "apks/Torvik-137.apk",
+ "size": 4792061,
+ "notes": "Faster all around: the Explore map comes back instantly and pans smoother, food search keeps up with your typing, and screens switch quicker. The bars no longer blur what's behind them."
 }
